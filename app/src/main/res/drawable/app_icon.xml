@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 应用内品牌标：底充满 108，白色电视放大到 62×42（占宽 57%、四周留白 23%），
+         屏幕圆角 8、播放键 20×26 光学居中、支杆 6 宽、底座 34×6 全圆角 -->
+    <path
+        android:fillColor="#FFFF6A47"
+        android:pathData="M 0 0 H 108 V 108 H 0 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M 31 25 H 77 A 8 8 0 0 1 85 33 V 59 A 8 8 0 0 1 77 67 H 31 A 8 8 0 0 1 23 59 V 33 A 8 8 0 0 1 31 25 Z" />
+    <path
+        android:fillColor="#FFFF5C3D"
+        android:pathData="M 46 33 L 66 46 L 46 59 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M 51 67 H 57 V 77 H 51 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M 40 77 H 68 A 3 3 0 0 1 71 80 A 3 3 0 0 1 68 83 H 40 A 3 3 0 0 1 37 80 A 3 3 0 0 1 40 77 Z" />
+</vector>

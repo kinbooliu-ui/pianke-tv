@@ -1,0 +1,28 @@
+# 复制到独立发布副本的 .gitignore；不会清除已提交到 Git 的文件。
+# 必须另行审查源码、资源、压缩包与历史提交中的秘密。
+.DS_Store
+.idea/
+*.iml
+.gradle/
+.kotlin/
+**/build/
+local.properties
+keystore.properties
+*.keystore
+*.jks
+*.p12
+*.pfx
+.env
+.env.*
+!.env.example
+.work/
+outputs/
+captures/
+*.log
+
+# 不要笼统排除 *.jar、整个 tools/ 或协议源码；可能是完整构建必需内容。
+# APK 放 Releases，与该版本完整源码关联；不要提交私人备份/账号导出。
+
+.local-signing/
+*.pem
+*.key

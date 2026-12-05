@@ -1,0 +1,68 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>片刻安装说明</title><style>*{box-sizing:border-box}body{margin:0;background:#f6f6f3;color:#282826;font:16px/1.9 -apple-system,BlinkMacSystemFont,"Microsoft YaHei",sans-serif}main{max-width:820px;margin:40px auto;padding:42px 48px;background:white;border:1px solid #e8e8e2;border-radius:18px}h1{font-size:30px;margin:0 0 8px;line-height:1.4}header p{color:#797971;margin:0}header{padding-bottom:24px;border-bottom:1px solid #e8e8e2}h2{font-size:20px;margin:0 0 12px;line-height:1.5}section{margin:30px 0}section:first-of-type{padding:18px 22px;background:#fff5eb;border-radius:12px}p{margin:10px 0;overflow-wrap:anywhere}a{color:#a74b0b}details{border-top:1px solid #e8e8e2;margin-top:28px;padding-top:20px}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.8 ui-monospace,SFMono-Regular,Consolas,monospace;background:#f7f7f3;border-radius:10px;padding:18px}@media(max-width:600px){main{margin:0;padding:28px 22px;border:0;border-radius:0}h1{font-size:27px}body{font-size:15px}}@media print{main{margin:0;border:0;padding:12px}details{display:none}}</style><main><header><h1>片刻安装说明</h1><p>0.38.5 · 通用新手版 · 推荐U盘安装</p></header><section><h2>先选一种方式</h2><p>有U盘：推荐按下面的U盘步骤安装，最简单。<br>没有U盘：可以尝试电脑直接安装，详细步骤见“电脑安装补充.txt”。<br>本应用适用于安卓电视或安卓电视盒子，其他电视系统不能直接安装APK。</p></section><section><h2>一、电视先这样设置</h2><p>1. 让电视连接Wi-Fi或网线，确保能正常上网。<br>2. 安装时若提示“允许安装未知应用／允许此来源”，按提示给当前安装工具授权。<br>   如需手动查找，可在电视设置的“应用”或“安全”中寻找相关选项。不同电视的名称可能不同。<br>3. 用U盘安装不需要开启开发者选项。只有电脑直接安装才需要调试设置。</p></section><section><h2>二、用U盘安装（推荐）</h2><p>1. 在电脑上解压收到的分享包。<br>2. 把“片刻.apk”复制到U盘最外层，打开U盘就能看到它。<br>3. 将U盘插到电视或电视盒子的USB接口。<br>4. 在电视打开“应用安装”或“文件管理”，选择U盘，再找到“片刻.apk”。<br>5. 按遥控器确认键，选择“安装”。完成后打开“片刻”。</p></section><section><h2>三、用电脑直接安装</h2><p>1. 电脑和电视连接同一个家里的网络。<br>2. 电视需要提供并开启“网络调试”或“无线调试”，首次连接时在电视上允许自己的电脑。<br>3. 电脑下载官方安装工具，按“电脑安装补充.txt”中对应Windows或Mac的步骤操作。<br>如果找不到调试设置，或电视禁止电脑安装，改用上面的U盘方法。</p></section><section><h2>四、安装好之后</h2><p>在电视应用列表找到白底、橙色摄像机图标，名字是“片刻”。<br>首页：左右选择，确认打开，下键继续往下浏览。<br>播放：确认暂停／播放，左右调整进度，下键打开选集和播放设置。<br>需要登录时使用自己的账号。</p></section><section><h2>常见问题</h2><p>• U盘里看不到安装包：先确认已解压，进入的是“应用安装／文件管理”，不是照片或视频分类。<br>• 提示不允许安装：按电视提示开启对应安装权限，再重新安装。<br>• 已经装过旧版：直接覆盖更新即可保留记录。若提示签名不一致，先联系分享者确认。<br>• 输入剧名：可用屏幕键盘，或用手机扫码输入。</p></section><p>分享包不附带分享者的账号、登录状态或观看记录。<br></p><p><a href="电脑安装补充.txt">打开电脑安装补充说明</a></p><details><summary>展开电脑安装详细步骤（可选）</summary><pre>片刻 · 电脑安装补充
+这是可选方法。不熟悉命令窗口或电视未开放调试时，请用U盘安装。
+
+1. 电视准备
+电脑和电视连接同一个家里的网络。
+打开电视设置，寻找“关于／设备信息”，找到“版本号”，连续按确认，直到出现开发者选项已启用的提示。
+在开发者选项开启电视实际提供的“网络调试／ADB调试／无线调试”。有些电视没有开放这些选项。
+首次连接时，留意电视上的授权窗口，允许自己的电脑。
+只有USB调试开关，不代表已开放网络连接；网络调试和无线调试应以电视实际提供的选项为准。
+
+2. 电脑准备
+从Google官方页面下载对应Windows或Mac的Platform-Tools：
+https://developer.android.com/tools/releases/platform-tools
+解压工具，把“片刻.apk”复制到其中的“platform-tools”文件夹。
+
+Windows：在该文件夹的空白处右键，选择“在终端中打开”；或在资源管理器地址栏输入powershell，再回车。
+Mac：打开“终端”，输入cd和一个空格，把platform-tools文件夹拖进去，再回车。
+
+3. 选择电视支持的连接方式
+以下IP只是示例，必须换成自己的电视在“网络设置”中显示的IP地址。
+
+方式A：电视明确提供网络调试，并显示端口为5555
+若电视显示其他端口，替换示例中的5555。
+
+Windows逐行输入：
+.\adb.exe connect 192.168.1.100:5555
+.\adb.exe devices
+.\adb.exe -s 192.168.1.100:5555 install -r &quot;片刻.apk&quot;
+
+Mac逐行输入：
+./adb connect 192.168.1.100:5555
+./adb devices
+./adb -s 192.168.1.100:5555 install -r &quot;片刻.apk&quot;
+
+devices列表里目标地址后显示“device”再执行最后一行。若显示unauthorized，请先到电视上允许连接。
+若未提供网络调试或端口，请不要假定5555可用，改用U盘安装。
+
+方式B：电视提供带配对码的“无线调试”
+在电视选择“使用配对码配对设备”。先使用配对窗口的IP和端口执行pair命令，再按电脑提示输入电视上的配对码。
+然后返回电视无线调试主页面，用该页面的“IP地址和端口”执行connect。
+配对端口与连接端口通常不同；下面两个端口都要替换成电视实际显示的值。
+
+Windows逐行输入：
+.\adb.exe pair 192.168.1.100:37123
+.\adb.exe connect 192.168.1.100:39567
+.\adb.exe devices
+.\adb.exe -s 192.168.1.100:39567 install -r &quot;片刻.apk&quot;
+
+Mac逐行输入：
+./adb pair 192.168.1.100:37123
+./adb connect 192.168.1.100:39567
+./adb devices
+./adb -s 192.168.1.100:39567 install -r &quot;片刻.apk&quot;
+
+4. 看安装结果
+Success：安装成功，到电视应用列表打开“片刻”。
+unauthorized：先在电视确认调试授权。
+连接超时／connection refused：检查IP、端口、调试开关及是否在同一网络。
+install apk has been disabled／INSTALL_FAILED_USER_RESTRICTED：电视限制电脑安装，改用U盘。
+签名不一致／INSTALL_FAILED_UPDATE_INCOMPATIBLE：先联系分享者，避免卸载后丢失旧记录。
+找不到文件：确认“片刻.apk”就在platform-tools文件夹，名称与命令一致。
+-r用于覆盖安装并保留原应用数据，仍要求新旧应用签名一致。
+完成后可在电视关闭本次使用的调试开关。
+
+工具与命令参考：
+https://developer.android.com/tools/adb
+https://developers.google.com/cast/docs/android_tv_receiver/debugging
+</pre></details></main></html>
