@@ -1,0 +1,30 @@
+{
+  "versionName": "0.38.6-design13",
+  "versionCode": 76,
+  "packageName": "com.hongguotv.nativeapp.design13",
+  "minSdk": 21,
+  "sourceCommit": "077cf0a49e654abdae3d948c2bcf873c0c736c27",
+  "bytes": 19489408,
+  "sha256": "ebe9d145e82633d51bbca91c10300bca9712a2c3aa81e3186a14e0c1604d598b",
+  "sourceUrl": "https://github.com/kinbooliu-ui/pianke-tv/tree/077cf0a49e654abdae3d948c2bcf873c0c736c27",
+  "validation": {
+    "assemble": "passed",
+    "lintErrors": 0,
+    "lintWarnings": 180,
+    "unitTests": {
+      "core": {
+        "tests": 518,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 9
+      },
+      "app": {
+        "tests": 126,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    "newDeviceAcceptance": false
+  }
+}
